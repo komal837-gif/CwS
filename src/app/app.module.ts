@@ -19,6 +19,7 @@ import { MaterialModule } from './shared/modules/material/material.module';
 import { ReactiveFormsModule } from '@angular/forms';
 import { LoaderInterceptor } from './shared/interceptor/loader.interceptor';
 import { RouterModule } from '@angular/router';
+import { NgbModule } from '@ng-bootstrap/ng-bootstrap';
 
 
 @NgModule({
@@ -45,7 +46,8 @@ import { RouterModule } from '@angular/router';
     MaterialModule,
     ReactiveFormsModule,
     RouterModule,
-    AppRoutingModule
+    AppRoutingModule,
+    NgbModule
   
   ],
   providers: [

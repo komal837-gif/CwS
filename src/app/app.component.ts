@@ -10,6 +10,7 @@ export class AppComponent implements OnInit{
 isLoading:boolean = false;
 
   title = 'CwS';
+  isOpen:boolean = false
 
  private loaderService = inject(LoaderService)
 
