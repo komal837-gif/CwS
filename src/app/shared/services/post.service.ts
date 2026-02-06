@@ -38,7 +38,7 @@ POST_URL = `${this.BASE_URL}/posts.json`
     this.emitNewSub.next(post)
   }
 
-  fetchAllTodos(){
+  fetchAllTodos():Observable<any>{
     return this.http.get<any>(this.POST_URL).pipe(
 
       map(Obj=>{
