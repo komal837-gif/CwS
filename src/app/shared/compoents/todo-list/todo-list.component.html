@@ -1,0 +1,16 @@
+<ng-container *ngIf="todoInfo.length > 0;else notodo">
+    <ul class="list-group-item">
+    <li class="list-group-item d-flex justify-content-between" *ngFor="let todo of todoInfo; trackby:trackById">
+        <strong>{{todo.todoItem}}</strong>
+        <div>
+            <button (click)="onEdit(todo)" mat-mini-fab class="mr-2" color="primary"><mat-icon>edit</mat-icon></button>
+            <button (click)="onRemove(todo)"  mat-mini-fab  color="warn"><mat-icon>delete</mat-icon></button>
+        </div>
+    </li>
+    </ul>
+</ng-container>
+<ng-template #notodo>
+    <p class="alert alert-info">
+        No Todo Available!!
+    </p>
+</ng-template>

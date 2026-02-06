@@ -1,0 +1,16 @@
+
+.title{
+    overflow:hidden;
+    text-overflow:ellipsis;
+    white-space: nowrap;
+}
+
+// .matCard{
+//     display:flex;
+
+// }
+mat-card.mat-card.mat-focus-indicator.h-100.matCard {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+}

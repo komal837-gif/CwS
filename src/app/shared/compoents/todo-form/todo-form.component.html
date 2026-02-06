@@ -1,0 +1,11 @@
+
+<h2 class="bg-warning text-center">{{isInEditMode ? 'Update Todo' : 'Add Todo'}}</h2>
+<form [formGroup]="todoForm" (ngSubmit)="onSubmit()">
+    <div class="form-group">
+        <label for="todoItem">TodoItem<sup>*</sup></label>
+        <input formControlName="todoItem" type="text" class="form-control">
+    </div>
+
+    <button *ngIf="!isInEditMode" class="btn btn-block" mat-raised-button color="primary">Add Todo</button>
+    <button  (click)="OnUpdate()" *ngIf="isInEditMode" type="button" class="btn btn-block" mat-raised-button color="accent">Update Todo</button>
+</form>
